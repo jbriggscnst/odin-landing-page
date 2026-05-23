@@ -1,0 +1,1 @@
+Project to implement a landing page based on a design provided. Doing this to learn how to build a simple front end from the ground up without any prior resources provided.
