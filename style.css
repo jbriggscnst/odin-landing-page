@@ -1,0 +1,198 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        'Segoe UI',
+        Roboto,
+        sans-serif;
+}
+
+body > div {
+    padding: 0 100px 100px;
+}
+
+.header,
+.hero {
+    display: flex;
+    justify-content: space-between;
+    background-color: #1F2937;
+    
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+    gap: 20px;
+}
+
+a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.header {
+    align-items: center;
+    padding-top: 20px;
+}
+
+.header-logo {
+    font-size: 24px;
+    font-weight: 600;
+    color: #f9faf8;
+}
+
+.hero {
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.hero img {
+    flex-shrink: 0;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 400px;
+}
+
+.hero-main-text {
+    font-size: 48px;
+    font-weight: 900;
+    color: #f9faf8;
+}
+
+.hero-subtext {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.hero-button {
+    border-radius: 4px;
+    background-color: #3882f6;
+    border: none;
+    margin-top: 10px;
+    width: 90px;
+    color: #f9faf8;
+    padding: 5px;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-header {
+    text-align: center;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+    padding: 50px;
+}
+
+.card-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card-container > img{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card-container > div {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    max-width: 160px;
+    color: #75777a;
+    gap: 10px;
+}
+
+.card-container img {
+    border-radius: 16px;
+}
+
+.quote {
+    background-color: #e5e7eb;
+    padding-top: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+.quote-text {
+    display: flex;
+    flex-direction: column;
+    max-width: 780px;
+
+}
+
+.quote-text i {
+    color: #1f2937;
+    font-size: 36px;
+    font-weight: 300;
+}
+
+.quote-text strong {
+    font-size: 25px;
+    text-align: end;
+}
+
+.sign-up .container {
+    background-color: #3882f6;
+    margin-top: 100px;
+    padding: 40px 80px;
+    border-radius: 4px;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.sign-up button {
+    background-color: #3882f6;
+    color: #f9faf8;
+    border: 2px solid #f9faf8;
+    border-radius: 4px;
+    padding: 0px;
+    width: 90px;
+    height: 25px;
+    align-self: center;
+
+    flex-shrink: 0;
+}
+
+.sign-up .main-text {
+    font-size: 20px;
+    font-weight: bolder;
+    color: #f9faf8;
+}
+
+.sign-up .subtext {
+    color: #f9faf8;
+    font-weight: 100;
+}
+
+.footer {
+    background-color: #1F2937;
+    padding: 0;
+}
+
+.footer .text {
+    text-align: center;
+    color: #f9faf8;
+    padding: 30px 0;
+}
