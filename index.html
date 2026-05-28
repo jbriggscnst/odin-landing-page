@@ -4,58 +4,70 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <title>Landing Page</title>
 </head>
 <body>
-    <div class="header">
-        <div class="header-logo">Header Logo</div>
-        <ul>
-            <div><a href="#">header link one</a></div>
-            <div><a href="#">header link two</a></div>
-            <div><a href="#">header link three</a></div> 
-        </ul>
-    </div>
+    <header class="site-header padding">
+        <div class="logo">Header Logo</div>
+        <nav class="links">
+            <ul>
+                <li><a href="#">header link one</a></li>
+                <li><a href="#">header link two</a></li>
+                <li><a href="#">header link three</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <div class="hero">
-        
-        <div class="hero-text">
-            <div class="hero-main-text">This website is awesome</div>
-            <div class="hero-subtext">This website has some subtext that goes here under the main title.</div>
-            <button class="hero-button">Sign up</button>
+    <section class="hero padding">
+        <div class="text">
+            <h1 class="main-text">This website is awesome</h1>
+            <h2 class="subtext">This website has some subtext that goes here under the main title.</h2>
+            <button class="button">Sign up</button>
         </div>
-
         <img src="./images/Placeholder.png" alt="placeholder image of a blue square" width="400px" height="250">
-    </div>
+    </section>
 
-    <div class="info">
-        <div class="info-header">Some random information.</div>
-        <div class="card-container">
-            <div><img src="./images/Placeholder.png" alt="placeholder image of a blue square">this is some subtext under an illustration or image</div>
-            <div><img src="./images/Placeholder.png" alt="placeholder image of a blue square">this is some subtext under an illustration or image</div>
-            <div><img src="./images/Placeholder.png" alt="placeholder image of a blue square">this is some subtext under an illustration or image</div>
-            <div><img src="./images/Placeholder.png" alt="placeholder image of a blue square">this is some subtext under an illustration or image</div>
+    <section class="info padding">
+        <h2 class="header">Some random information.</h2>
+        <div class="container">
+            <div class="info-card">
+                <img src="./images/Placeholder.png" alt="placeholder image of a blue square">
+                <p>this is some subtext under an illustration or image</p>
+            </div>
+            <div class="info-card">
+                <img src="./images/Placeholder.png" alt="placeholder image of a blue square">
+                <p>this is some subtext under an illustration or image</p>
+            </div>
+            <div class="info-card">
+                <img src="./images/Placeholder.png" alt="placeholder image of a blue square">
+                <p>this is some subtext under an illustration or image</p>
+            </div>
+            <div class="info-card">
+                <img src="./images/Placeholder.png" alt="placeholder image of a blue square">
+                <p>this is some subtext under an illustration or image</p>
+            </div>
         </div>
-    </div>
+    </section>
 
-    <div class="quote">
-        <div class="quote-text">
+    <section class="quote padding">
+        <blockquote>
             <i>This is an inspiring quote, or a testimonial from a customer. Maybe it's just filling up space, or maybe people will actually read it. Who knows? All I know is that it looks nice.</i>
             <strong>-Loki, God of Mischief</strong>
-        </div>
-    </div>
+        </blockquote>
+    </section>
 
-    <div class="sign-up">
+    <section class="sign-up padding">
         <div class="container">
             <div class="text">
-                <div class="main-text">Call the action! It's time!</div>
-                <div class="subtext">Sign up for our product by clicking that button over there!</div>
+                <h2 class="main-text">Call to action! It's time!</h2>
+                <h3 class="subtext">Sign up for our product by clicking that button over there!</h3>
             </div>
             <button>Sign up</button>
         </div>
-    </div>
+    </section>
     
-    <div class="footer">
+    <footer class="footer padding">
         <div class="text">Copyright © The Odin Project 2021</div>
-    </div>
+    </footer>
 </body>
 </html>

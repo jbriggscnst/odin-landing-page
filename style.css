@@ -15,11 +15,11 @@ body {
         sans-serif;
 }
 
-body > div {
+.padding {
     padding: 0 100px 100px;
 }
 
-.header,
+.site-header,
 .hero {
     display: flex;
     justify-content: space-between;
@@ -27,7 +27,7 @@ body > div {
     
 }
 
-ul {
+.links ul {
     list-style-type: none;
     display: flex;
     padding: 0;
@@ -35,18 +35,18 @@ ul {
     gap: 20px;
 }
 
-a {
+.links a {
     text-decoration: none;
     font-size: 18px;
     color: #E5E7EB;
 }
 
-.header {
+.site-header {
     align-items: center;
-    padding-top: 20px;
+    padding-top: 15px;
 }
 
-.header-logo {
+.site-header .logo {
     font-size: 24px;
     font-weight: 600;
     color: #f9faf8;
@@ -61,25 +61,28 @@ a {
     flex-shrink: 0;
 }
 
-.hero-text {
+.hero .text {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     max-width: 400px;
 }
 
-.hero-main-text {
+.hero .main-text {
     font-size: 48px;
     font-weight: 900;
     color: #f9faf8;
+    margin: 0;
 }
 
-.hero-subtext {
+.hero .subtext {
     font-size: 18px;
+    font-weight: 100;
     color: #E5E7EB;
+    margin: 0;
 }
 
-.hero-button {
+.hero button {
     border-radius: 4px;
     background-color: #3882f6;
     border: none;
@@ -94,27 +97,22 @@ a {
     flex-direction: column;
 }
 
-.info-header {
+.info .header {
     text-align: center;
     font-size: 36px;
     color: #1f2937;
     font-weight: 900;
     padding: 50px;
+    margin: 0;
 }
 
-.card-container {
+.info .container {
     display: flex;
     gap: 20px;
     justify-content: center;
 }
 
-.card-container > img{
-    display: flex;
-    gap: 20px;
-    justify-content: center;
-}
-
-.card-container > div {
+.info-card {
     text-align: center;
     display: flex;
     flex-direction: column;
@@ -123,7 +121,11 @@ a {
     gap: 10px;
 }
 
-.card-container img {
+.info-card p {
+    margin: 0;
+}
+
+.info-card img {
     border-radius: 16px;
 }
 
@@ -134,20 +136,20 @@ a {
     justify-content: center;
 }
 
-.quote-text {
+.quote blockquote {
     display: flex;
     flex-direction: column;
     max-width: 780px;
 
 }
 
-.quote-text i {
+.quote i {
     color: #1f2937;
     font-size: 36px;
     font-weight: 300;
 }
 
-.quote-text strong {
+.quote strong {
     font-size: 25px;
     text-align: end;
 }
@@ -177,17 +179,20 @@ a {
 
 .sign-up .main-text {
     font-size: 20px;
+    margin: 0;
     font-weight: bolder;
     color: #f9faf8;
 }
 
 .sign-up .subtext {
     color: #f9faf8;
+    margin: 0;
     font-weight: 100;
 }
 
 .footer {
     background-color: #1F2937;
+    margin: 0;
     padding: 0;
 }
 
